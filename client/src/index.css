@@ -1,0 +1,11 @@
+:root{--brand:#1b1916;--bg:#f6f2ec;--card:#fff;--ink:#1b1916;--mute:#80776b;--line:#ddd5c8;--accent:#a58a63;--bad:#a4262c}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:400;line-height:1.1}
+em{font-style:italic}
+img{max-width:100%;display:block}
+a{color:inherit}
+input,select,textarea,button{font:inherit;color:inherit}
+::selection{background:var(--ink);color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
